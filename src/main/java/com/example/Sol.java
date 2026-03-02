@@ -25,6 +25,7 @@ public class Sol {
         }
         sc.close();
         printTarget(targetList);
+        startWrite(targetList);
     }
 
     //Írjon fügvényt, ami kiírja a lista elemeit
@@ -32,5 +33,15 @@ public class Sol {
         for (int i = 0; i < targeList.size(); i++) {
             System.out.println(targeList.get(i));
         }
+    }
+
+    public void startWrite(List<String> targeList) {
+        StringBuilder stringBuilder = new StringBuilder()
+        for(String target: targeList) {
+            stringBuilder.append(target);
+            stringBuilder.append("\n");
+        }
+        String content = "";
+        Storage.writeToFile(null);
     }
 }

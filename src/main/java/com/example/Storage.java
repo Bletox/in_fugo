@@ -6,7 +6,7 @@ import java.io.IOException;
 public class Storage {
     public static void writeToFile(String content) {
         //itt kezeljük a hibát/kivételt
-        try {WeiteToFile(content);
+        try {WriteToFile(content);
         } catch (IOException e) {
             System.err.println("Hiba! A fájl nem írható");
             System.err.println(e.getMessage());
